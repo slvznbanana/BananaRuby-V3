@@ -1,0 +1,3 @@
+-- Nome alterado para Silva Cat conforme solicitado
+_G.HubName = "Silva Cat"
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-New-redz-hub-138537"))()
